@@ -1,0 +1,17 @@
+{
+  "name": "fnb-food-safety-license-dossier",
+  "displayName": "Lập hồ sơ xin Giấy chứng nhận cơ sở đủ điều kiện An toàn thực phẩm (ATTP)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-food-safety-license-dossier",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập hồ sơ xin Giấy chứng nhận cơ sở đủ điều kiện An toàn thực phẩm (ATTP) - chuẩn bị đầy đủ hồ sơ pháp lý, thiết kế mặt bằng bếp một chiều | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-food-safety-license-dossier cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-food-safety-license-dossier"
+  ]
+}
